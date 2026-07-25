@@ -1,0 +1,6 @@
+{
+  "name": "Seguros de Gastos Médicos - Asesoría Profesional",
+  "description": "Sitio web oficial de agente certificada de seguros de gastos médicos mayores y menores. Consulta de coberturas, cédula profesional verificable y agendamiento de videollamadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
