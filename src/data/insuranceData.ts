@@ -1,26 +1,26 @@
 import { CertificateData, InsuranceOption, Testimonial, FaqItem } from '../types';
 
 export const AGENT_PROFILE = {
-  fullName: 'Lic. Sofía Elena Mendoza R.',
+  fullName: 'Lic. Yolanda Marcela Bañuelos Lara.',
   title: 'Asesora Certificada en Seguros de Salud y Gastos Médicos',
   cnsfNumber: 'C1948205',
   yearsOfExperience: 12,
   protectedFamilies: '380+',
   satisfactionRate: '99.2%',
-  whatsappNumber: '525541928374',
-  email: 'sofia.mendoza@seguros-salud.mx',
-  officeLocation: 'Paseo de la Reforma 483, Cuauhtémoc, Ciudad de México',
-  phoneDisplay: '+52 (55) 4192-8374',
+  whatsappNumber: '522222155930',
+  email: 'markcelaban@hotmail.com',
+  officeLocation: 'Rio Papagayo 5512 Col. La hacienda, Puebla, Pue. C.P. 72570',
+  phoneDisplay: '+52 (222) 2155930',
   bio: 'Apasionada por brindar certidumbre financiera a las familias mexicanas. Mi misión es eliminar las letras chiquitas y encontrar el seguro de gastos médicos mayores o menores que realmente se ajuste a tus necesidades y presupuesto, acompañándote en cada siniestro o trámite.',
   avatarUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600',
 };
 
 export const CERTIFICATE_INFO: CertificateData = {
-  agentName: 'SOFÍA ELENA MENDOZA RAMÍREZ',
+  agentName: 'YOLANDA MARCELA BAÑUELOS LARA',
   licenseNumber: 'C1948205-CNSF',
   licenseType: 'CÉDULA TIPO B (Persona Física - Gastos Médicos, Accidentes y Vida)',
   authority: 'Comisión Nacional de Seguros y Fianzas (CNSF) / SHCP',
-  validFrom: '15/MARZO/2014',
+  validFrom: '15/MARZO/2025',
   validUntil: '15/MARZO/2028',
   status: 'VIGENTE',
   allowedBranches: [
@@ -36,10 +36,7 @@ export const PARTNER_INSURERS = [
   { name: 'GNP Seguros', logoText: 'GNP', color: 'bg-blue-900' },
   { name: 'AXA Seguros', logoText: 'AXA', color: 'bg-red-700' },
   { name: 'MetLife México', logoText: 'MetLife', color: 'bg-sky-700' },
-  { name: 'Seguros Monterrey NY Life', logoText: 'Monterrey', color: 'bg-blue-800' },
-  { name: 'Plan Seguro', logoText: 'Plan Seguro', color: 'bg-teal-700' },
-  { name: 'Bupa México', logoText: 'Bupa', color: 'bg-cyan-800' },
-  { name: 'Chubb Seguros', logoText: 'Chubb', color: 'bg-slate-800' },
+  { name: 'Seguros Monterrey NY Life', logoText: 'Monterrey', color: 'bg-blue-800' }
 ];
 
 export const INSURANCE_OPTIONS: InsuranceOption[] = [
@@ -80,14 +77,14 @@ export const INSURANCE_OPTIONS: InsuranceOption[] = [
     iconName: 'Stethoscope'
   },
   {
-    id: 'plan-integral-360',
-    title: 'Plan Integral 360° (Mayores + Menores)',
+    id: 'keralty-planmed',
+    title: 'Keralty Planmed',
     category: 'INTEGRAL',
     badge: 'Máxima Tranquilidad',
     shortDesc: 'La combinación perfecta: la prevención cotidiana de los gastos menores unida al blindaje catastrófico de los gastos médicos mayores.',
     keyBenefits: [
       '0 deducible en accidentes graves',
-      'Acompañamiento personalizado directo con la Lic. Sofía Mendoza',
+      'Acompañamiento personalizado directo con la Lic. Yolanda Bañuelos',
       'Descuentos en deducible por permanencia sin siniestralidad',
       'Asistencia médica telefónica y nutricional 24/7',
       'Red hospitalaria preferencial con ingreso directo sin anticipo',

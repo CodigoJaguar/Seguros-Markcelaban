@@ -78,7 +78,7 @@ export default function App() {
       <WhyChooseAgent />
 
       {/* Client Testimonials */}
-      <Testimonials />
+      {/* <Testimonials /> */}
 
       {/* Frequently Asked Questions */}
       <FaqSection onScheduleCall={() => handleScrollToBooking()} />

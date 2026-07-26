@@ -351,7 +351,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ initialNotes = '
                   Nos vemos el {formData.date} a las {formData.timeSlot}
                 </h3>
                 <p className="text-slate-300 text-sm max-w-lg mx-auto">
-                  Hemos registrado tu sesión con la <strong className="text-white">Lic. Sofía Mendoza</strong>. Te enviamos una confirmación por correo electrónico a <span className="text-blue-300 font-semibold">{formData.email}</span> con el enlace de Google Meet.
+                  Hemos registrado tu sesión con la <strong className="text-white">Lic. Yolanda Bañuelos</strong>. Te enviamos una confirmación por correo electrónico a <span className="text-blue-300 font-semibold">{formData.email}</span> con el enlace de Google Meet.
                 </p>
               </div>
 

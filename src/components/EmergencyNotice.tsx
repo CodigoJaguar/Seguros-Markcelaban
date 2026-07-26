@@ -21,7 +21,7 @@ export const EmergencyNotice: React.FC = () => {
                 ¿Tienes una Urgencia Médica u Hospitalización en Curso?
               </h3>
               <p className="text-xs md:text-sm text-red-100 mt-1 max-w-2xl leading-relaxed">
-                Si eres asegurado con la Lic. Sofía Mendoza y requieres reporte de ingreso a hospital o carta pase inmediata, comunícate directamente por teléfono o WhatsApp.
+                Si eres asegurado con la Lic. Yolanda Bañuelos y requieres reporte de ingreso a hospital o carta pase inmediata, comunícate directamente por teléfono o WhatsApp.
               </p>
             </div>
           </div>

@@ -28,7 +28,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCertificateModal, onSchedu
     { name: 'Cédula Profesional', href: '#cedula' },
     { name: 'Simulador', href: '#simulador' },
     { name: 'Filosofía', href: '#filosofia' },
-    { name: 'Testimonios', href: '#testimonios' },
+    // { name: 'Testimonios', href: '#testimonios' },
     { name: 'Preguntas', href: '#faq' },
   ];
 
@@ -95,7 +95,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenCertificateModal, onSchedu
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-extrabold text-base md:text-lg tracking-tight text-white">
-                  Sofía Mendoza
+                  Yolanda Bañuelos
                 </span>
                 <span className="text-[10px] uppercase tracking-wider font-bold bg-blue-900/80 text-blue-200 px-1.5 py-0.5 rounded border border-blue-700/50">
                   Agente CNSF
