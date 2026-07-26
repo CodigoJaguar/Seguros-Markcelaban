@@ -131,7 +131,7 @@ export const BookingSection: React.FC<BookingSectionProps> = ({ initialNotes = '
                         desc: 'Consultas de rutina, especialistas, pediatría, laboratorios y medicamentos.',
                       },
                       {
-                        title: 'Plan Integral 360° (Mayores + Menores)',
+                        title: 'Keralty° (Mayores + Menores)',
                         desc: 'La cobertura más completa desde la consulta cotidiana hasta el hospital.',
                       },
                       {
