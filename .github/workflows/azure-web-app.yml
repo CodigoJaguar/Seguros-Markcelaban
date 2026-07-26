@@ -3,7 +3,7 @@ name: Azure Static Web Apps CI/CD
 on:
   push:
     branches:
-      - main 
+      - main
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches:
@@ -16,29 +16,29 @@ jobs:
     name: Build and Deploy Job
     steps:
       - uses: actions/checkout@v4
-        with:
-          submodules: true
 
+      # 1. Configurar Node.js en GitHub Actions
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20 # Se recomienda Node 20 LTS por estabilidad
+          cache: 'npm'
+
+      # 2. Instalar dependencias y compilar el proyecto en GitHub
+      - name: Install dependencies and Build
+        run: |
+          npm ci
+          npm run build
+
+      # 3. Subir el resultado compilado a Azure
       - name: Build And Deploy
         id: builddeploy
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
-          repo_token: ${{ secrets.GITHUB_TOKEN }} # Para comentar previews en las PRs
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
           action: "upload"
-          ###### Configuración del proyecto ######
-          app_location: "/"       # Raíz donde está tu package.json
-          api_location: ""        # Déjalo vacío si no usas Azure Functions en el repo
-          output_location: "dist" # Usa "dist" si estás usando Vite en lugar de Create React App
-
-  close_pull_request_job:
-    if: github.event_name == 'pull_request' && github.event.action == 'closed'
-    runs-on: ubuntu-latest
-    name: Close Pull Request Job
-    steps:
-      - name: Close Pull Request
-        id: closepullrequest
-        uses: Azure/static-web-apps-deploy@v1
-        with:
-          azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }}
-          action: "close"
+          app_location: "dist" # Si usas Vite es "dist". Si usas Create React App es "build"
+          api_location: ""
+          output_location: ""  # Se deja vacío porque el sitio ya fue compilado
+          skip_app_build: true # ¡CLAVE! Le dice a Azure que NO use Oryx
