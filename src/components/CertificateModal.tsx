@@ -48,7 +48,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ isOpen, onCl
             </span>
           </div>
           <p className="text-sm text-slate-600">
-            Documento de acreditación oficial conforme al Artículo 91 de la Ley de Instituciones de Seguros y de Fianzas.
+            Con fundamento en los articulos 2° y 3° del reglamento de agentes de seguros y de fianzas, la presente autorización faculta al agente a realizar actividades de intermediación y obliga a observar y cumplir la normativa que le resulta aplicable, a saber, Ley de instituciones de seguros y de fianzas, Reglamento de agentes de seguros y de fianzas, Circular única de seguros y fianzas y demás disposiciones de carácter general que al efecto se emitan.
           </p>
         </div>
 
@@ -127,7 +127,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ isOpen, onCl
             <div>
               <h4 className="text-sm font-bold text-blue-950">Garantía de Legitimidad y Asesoría Imparcial</h4>
               <p className="text-xs text-blue-900 mt-1 leading-relaxed">
-                Estar acreditada ante la CNSF implica contar con seguro de responsabilidad civil vigente, estar sujeta a la ley de protección al usuario financiero (CONDUSEF) y brindar propuestas directamente con recibos oficiales emitidos por las aseguradoras participantes.
+                Estar acreditada ante la CNSF implica contar con seguro de responsabilidad civil vigente.
               </p>
             </div>
           </div>
@@ -152,15 +152,15 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({ isOpen, onCl
             >
               Cerrar
             </button>
-            <button
+            {/* <button
               onClick={() => {
                 onClose();
                 onScheduleCall();
               }}
               className="px-5 py-2.5 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-lg shadow-md transition-all flex items-center justify-center gap-2 w-full sm:w-auto"
             >
-              Agendar Videollamada con la Lic. Sofía
-            </button>
+              Agendar Videollamada
+            </button> */}
           </div>
         </div>
       </div>

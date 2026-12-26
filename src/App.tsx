@@ -67,9 +67,9 @@ export default function App() {
       />
 
       {/* Interactive Calculator / Simulator */}
-      <InteractiveCalculator
+      {/* <InteractiveCalculator
         onScheduleCallWithQuote={(quoteSummary) => handleScrollToBooking(quoteSummary)}
-      />
+      /> */}
 
       {/* Direct Booking Section for Video Calls */}
       <BookingSection initialNotes={bookingNotes} />

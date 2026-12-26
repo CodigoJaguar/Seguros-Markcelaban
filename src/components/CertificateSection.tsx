@@ -135,7 +135,7 @@ export const CertificateSection: React.FC<CertificateSectionProps> = ({
               </div>
               <div>
                 <p className="text-xs font-bold text-white">Certificado Protegido por Seguro de Responsabilidad Civil</p>
-                <p className="text-[11px] text-slate-300">Garantía de asesoría regulada por CONDUSEF e impositiva conforme a Ley.</p>
+                <p className="text-[11px] text-slate-300"></p>
               </div>
             </div>
 

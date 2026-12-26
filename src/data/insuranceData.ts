@@ -3,7 +3,7 @@ import { CertificateData, InsuranceOption, Testimonial, FaqItem } from '../types
 export const AGENT_PROFILE = {
   fullName: 'Lic. Yolanda Marcela Bañuelos Lara.',
   title: 'Asesora Certificada en Seguros de Salud y Gastos Médicos',
-  cnsfNumber: 'C1948205',
+  cnsfNumber: 'C416176',
   yearsOfExperience: 12,
   protectedFamilies: '380+',
   satisfactionRate: '99.2%',
@@ -17,26 +17,23 @@ export const AGENT_PROFILE = {
 
 export const CERTIFICATE_INFO: CertificateData = {
   agentName: 'YOLANDA MARCELA BAÑUELOS LARA',
-  licenseNumber: 'C1948205-CNSF',
-  licenseType: 'CÉDULA TIPO B (Persona Física - Gastos Médicos, Accidentes y Vida)',
+  licenseNumber: 'C416176',
+  licenseType: 'CÉDULA TIPO B - RIESGOS EMPRESARIALES DE PERSONAS Y DAÑOS',
   authority: 'Comisión Nacional de Seguros y Fianzas (CNSF) / SHCP',
-  validFrom: '15/MARZO/2025',
-  validUntil: '15/MARZO/2028',
+  validFrom: '07/MAYO/2026',
+  validUntil: '07/MAYO/2029',
   status: 'VIGENTE',
   allowedBranches: [
-    'Gastos Médicos Mayores Individual y Colectivo',
+    'Gastos Médicos Mayores Individual',
     'Gastos Médicos Menores y Prevención',
-    'Accidentes Personales',
-    'Vida y Salud Integrada'
+    'Daños y Responsabilidad Civil',
   ],
-  rfc: 'MERS850412H38',
+  rfc: 'BALY501219GX2',
 };
 
 export const PARTNER_INSURERS = [
   { name: 'GNP Seguros', logoText: 'GNP', color: 'bg-blue-900' },
-  { name: 'AXA Seguros', logoText: 'AXA', color: 'bg-red-700' },
-  { name: 'MetLife México', logoText: 'MetLife', color: 'bg-sky-700' },
-  { name: 'Seguros Monterrey NY Life', logoText: 'Monterrey', color: 'bg-blue-800' }
+  { name: 'AXA Seguros', logoText: 'AXA', color: 'bg-red-700' }
 ];
 
 export const INSURANCE_OPTIONS: InsuranceOption[] = [
@@ -65,12 +62,12 @@ export const INSURANCE_OPTIONS: InsuranceOption[] = [
     badge: 'Salud del Día a Día',
     shortDesc: 'Cobertura orientada a la prevención, consultas de rutina, pediatría, médicos generales, laboratorio, medicamentos y urgencias menores.',
     keyBenefits: [
-      'Consultas con médicos de red a costo simbólico ($100 - $250 MXN) o $0 copago',
+      'Consultas con médicos de forma presencial ó por videollamada',
       'Check-ups preventivos anuales con biometría, química sanguínea y electrocardiograma',
-      'Atención médica domiciliaria y videoconsultas 24/7 ilimitadas',
-      'Red de descuentos de hasta 50% en laboratorios y farmacias',
-      'Urgencias menores (curaciones, fracturas simples, esguinces)',
-      'Servicio de ambulancia terrestre de urgencia sin costo'
+      'Atención a emergencias',
+      'Red de descuentos en laboratorios y farmacias',
+      'Atención a padecimientos recurrentes y enfermedades crónicas',
+      'Servicio de ambulancia terrestre de urgencia'
     ],
     idealFor: 'Familias con niños pequeños, adultos mayores o personas que buscan reducir el gasto corriente diario en consultas y medicamentos.',
     averageMonthlyMXN: 'Desde $450 MXN / mes',

@@ -21,7 +21,7 @@ export const CoverageComparison: React.FC<CoverageComparisonProps> = ({ onSchedu
             Opciones de Protección a tu Medida
           </span>
           <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
-            ¿Gastos Médicos Mayores, Menores o Ambos?
+            Medicina preventiva 
           </h2>
           <p className="mt-3 text-slate-600 text-base leading-relaxed">
             Comprende la diferencia clave de cada nivel de protección y elige el esquema que mejor se adapte a tu estilo de vida y etapa familiar.
