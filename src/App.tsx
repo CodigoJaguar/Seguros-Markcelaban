@@ -16,6 +16,7 @@ import { FaqSection } from './components/FaqSection';
 import { EmergencyNotice } from './components/EmergencyNotice';
 import { Footer } from './components/Footer';
 import { CertificateModal } from './components/CertificateModal';
+import { ChatBubble } from './components/ChatBubble';
 
 export default function App() {
   const [isCertificateModalOpen, setIsCertificateModalOpen] = useState(false);
@@ -91,6 +92,8 @@ export default function App() {
         onOpenCertificateModal={() => setIsCertificateModalOpen(true)}
         onScheduleCall={() => handleScrollToBooking()}
       />
+
+      <ChatBubble />
 
       {/* Certificate Verification Modal */}
       <CertificateModal
